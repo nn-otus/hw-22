@@ -84,7 +84,7 @@ root@u22-titan:/etc/prometheus# systemctl status grafana-server
 ```  
 </details>
 
-### Экспортеры  
+### 2. Экспортеры  
 
 Передачу данных в Prometheus настраиваем через экспортеры. 
 Для Linux ставим дефолтный экспортер node_exporter-1.8.2.linux-amd64
@@ -138,7 +138,7 @@ systemctl status node_exporter
 ```
 windows_exporter.exe --config.file="C:\Program Files\windows_exporter\windows_exporter.yaml"
 ```
-### Проверка
+### 3. Проверка
 Подключаемся веб-браузером по ip Prometheus на порт 9090
 ![Скриншот prometheus page](pics/1_prometheus_page.PNG)  
 
@@ -151,7 +151,7 @@ windows_exporter.exe --config.file="C:\Program Files\windows_exporter\windows_ex
 Популярнейший дашборд для node_exporter  
 ![Скриншот grafana](pics/4_grafana.PNG)
 
-### Zabbix
+### 4. Zabbix
 По условиям задачи требуется настроить zabbix:  
 ```  
 nn@zbx-01:~$ zabbix_server -V
